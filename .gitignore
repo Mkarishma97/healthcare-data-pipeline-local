@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+
+# Output data
+data/processed_events.json
+
+# OS files
+.DS_Store
+Thumbs.db

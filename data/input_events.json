@@ -1,0 +1,22 @@
+[
+  {
+    "event_id": "EVT001",
+    "patient_id": 1001,
+    "event_type": "LAB",
+    "value": 8.2,
+    "abnormal": true
+  },
+  {
+    "event_id": "EVT002",
+    "patient_id": 1002,
+    "event_type": "VITAL",
+    "value": 120,
+    "abnormal": false
+  },
+  {
+    "event_id": "EVT003",
+    "patient_id": 1003,
+    "event_type": "LAB",
+    "abnormal": true
+  }
+]
